@@ -61,7 +61,7 @@ The application is built on top of Laravel 10 Php Framework which requires a web
 1. clone the repository: `git clone https://github.com/davymaish/harambee.git`
 2. create a database
 3. create configuration env file `.env` refer to `.env.example`
-4. install: `composer install --no-dev`
+4. install: `composer install`
 5. link storage: `php artisan storage:link`
 6. setup database tables: `php artisan migrate --seed`
 
